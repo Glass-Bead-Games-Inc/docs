@@ -1,68 +1,487 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Shanhai Design",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
     "dark": "#15803D"
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Overview",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Start here",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "content/README",
+              "content/MASTER_DESIGN_DOC",
+              "content/design-principles",
+              "content/3c",
+              "content/PRIORITY_ANALYSIS"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Vision",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "content/vision/player-fantasy",
+              "content/vision/AI_ARCHITECTURE",
+              "content/vision/DIRECTOR_SYSTEM",
+              "content/vision/LUOSHU_PIPELINE"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Player journey",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "content/player-journey/player-journey",
+              "content/player-journey/narrative-branches",
+              "content/player-journey/narrative-feel",
+              "content/player-journey/endgame",
+              "content/player-journey/vision-beyond"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Project management",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "content/project-management/pm-workflow",
+              "content/market_analysis/competitor-negative-feedback"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Core systems",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Combat",
             "pages": [
-              "api-reference/introduction"
+              "content/combat/combat",
+              "content/combat/skills",
+              "content/combat/enemies",
+              "content/combat/status-effects"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Combat proposals",
+            "expanded": false,
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "content/combat/proposals/p-boss-design-philosophy",
+              "content/combat/proposals/p-elemental-resonance",
+              "content/combat/proposals/p-enemy-emotion",
+              "content/combat/proposals/p-enemy-perception",
+              "content/combat/proposals/p-monster-ai-personality",
+              "content/combat/proposals/p-wuxing-resistance-affinity"
+            ]
+          },
+          {
+            "group": "Crafting",
+            "pages": [
+              "content/crafting/crafting",
+              "content/crafting/item-recipe-redesign",
+              "content/crafting/consistency-audit",
+              "content/crafting/dont-starve-comparison"
+            ]
+          },
+          {
+            "group": "Recipes",
+            "pages": [
+              "content/crafting/recipes/alchemy",
+              "content/crafting/recipes/cooking",
+              "content/crafting/recipes/smelting",
+              "content/crafting/recipes/weapons-tools",
+              "content/crafting/recipes/balance-log"
+            ]
+          },
+          {
+            "group": "Crafting proposals",
+            "expanded": false,
+            "pages": [
+              "content/crafting/proposals/p-alchemy-system",
+              "content/crafting/proposals/p-danfire-system",
+              "content/crafting/proposals/p-essence-core-system",
+              "content/crafting/proposals/p-experimentation-system",
+              "content/crafting/proposals/p-food-freshness-tiers",
+              "content/crafting/proposals/p-forging-system",
+              "content/crafting/proposals/p-imbuement-system",
+              "content/crafting/proposals/p-minigames-and-quality",
+              "content/crafting/proposals/p-smelting-resource-loop",
+              "content/crafting/proposals/p-spirit-automation",
+              "content/crafting/proposals/p-tool-tier-progression",
+              "content/crafting/proposals/p-weapon-crafting-gambling"
+            ]
+          },
+          {
+            "group": "Cultivation",
+            "pages": [
+              "content/cultivation/cultivation",
+              "content/cultivation/breakthrough",
+              "content/cultivation/meditation"
+            ]
+          },
+          {
+            "group": "Cultivation proposals",
+            "expanded": false,
+            "pages": [
+              "content/cultivation/proposals/p-cultivation-path-divergence",
+              "content/cultivation/proposals/p-realm-specific-rituals",
+              "content/cultivation/proposals/p-ritual-execution-framework",
+              "content/cultivation/proposals/p-ritual-type-taxonomy",
+              "content/cultivation/proposals/p-tribulation-system"
+            ]
+          },
+          {
+            "group": "Building",
+            "pages": [
+              "content/building/building",
+              "content/building/wall-gate-system"
+            ]
+          },
+          {
+            "group": "Building proposals",
+            "expanded": false,
+            "pages": [
+              "content/building/proposals/p-ai-automata-builder",
+              "content/building/proposals/p-blueprint-acquisition-paths",
+              "content/building/proposals/p-building-durability-repair",
+              "content/building/proposals/p-cave-dwelling-system",
+              "content/building/proposals/p-construction-phases",
+              "content/building/proposals/p-formation-array-system",
+              "content/building/proposals/p-leyline-site-selection",
+              "content/building/proposals/p-passive-production-buildings",
+              "content/building/proposals/p-ritual-prerequisite-buildings"
+            ]
+          },
+          {
+            "group": "Survival",
+            "pages": [
+              "content/survival/survival",
+              "content/survival/day-night"
+            ]
+          },
+          {
+            "group": "Survival proposals",
+            "expanded": false,
+            "pages": [
+              "content/survival/proposals/p-fatigue-rest",
+              "content/survival/proposals/p-four-calamities",
+              "content/survival/proposals/p-night-spirit-spawning",
+              "content/survival/proposals/p-regional-beast-tides",
+              "content/survival/proposals/p-resistance-affinity",
+              "content/survival/proposals/p-shelter-comfort"
+            ]
+          },
+          {
+            "group": "Exploration",
+            "pages": [
+              "content/exploration/exploration",
+              "content/exploration/spirit-vision",
+              "content/exploration/world-map"
+            ]
+          },
+          {
+            "group": "Exploration proposals",
+            "expanded": false,
+            "pages": [
+              "content/exploration/proposals/p-biome-framework",
+              "content/exploration/proposals/p-hybrid-map-pcg",
+              "content/exploration/proposals/p-poi-system",
+              "content/exploration/proposals/p-puzzle-system"
+            ]
+          },
+          {
+            "group": "Gathering",
+            "pages": [
+              "content/gathering/gathering",
+              "content/gathering/biome-distribution"
+            ]
+          },
+          {
+            "group": "Gathering proposals",
+            "expanded": false,
+            "pages": [
+              "content/gathering/proposals/p-respawn-lifecycle"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Progression & Economy",
+        "groups": [
+          {
+            "group": "Progression",
+            "pages": [
+              "content/progression/progression-architecture",
+              "content/progression/attributes",
+              "content/progression/skill-system",
+              "content/progression/skill-system-research",
+              "content/progression/ascension",
+              "content/progression/lifespan",
+              "content/progression/ui-character"
+            ]
+          },
+          {
+            "group": "Progression proposals",
+            "expanded": false,
+            "pages": [
+              "content/progression/proposals/p-narrative-check-system",
+              "content/progression/proposals/p-skill-research-system"
+            ]
+          },
+          {
+            "group": "Inventory & Economy",
+            "pages": [
+              "content/inventory/item-economy",
+              "content/inventory/equipment",
+              "content/inventory/item-client-comparison",
+              "content/inventory/ui-inventory"
+            ]
+          },
+          {
+            "group": "Interaction",
+            "pages": [
+              "content/interaction/interaction",
+              "content/interaction/action-consequences"
+            ]
+          },
+          {
+            "group": "Interaction proposals",
+            "expanded": false,
+            "pages": [
+              "content/interaction/proposals/p-npc-dialogue-architecture",
+              "content/interaction/proposals/p-npc-service-tiers"
+            ]
+          },
+          {
+            "group": "Society",
+            "pages": [
+              "content/society/society",
+              "content/society/npc-interaction-catalog",
+              "content/society/npc-implementation-plan",
+              "content/society/npc-scheme-system"
+            ]
+          },
+          {
+            "group": "Society proposals",
+            "expanded": false,
+            "pages": [
+              "content/society/proposals/p-relationship-reputation"
+            ]
+          },
+          {
+            "group": "Multiplayer",
+            "pages": [
+              "content/multiplayer/multiplayer"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "World & Narrative",
+        "groups": [
+          {
+            "group": "Worldview",
+            "pages": [
+              "content/world/worldview",
+              "content/world/world-bible",
+              "content/world/worldview-reference-analysis",
+              "content/world/narrative-pillars",
+              "content/world/factions",
+              "content/world/baijia-schools",
+              "content/world/glossary",
+              "content/world/lore-sources"
+            ]
+          },
+          {
+            "group": "Geography & Biomes",
+            "pages": [
+              "content/world/geography",
+              "content/world/biome-ecology",
+              "content/world/entity-ontology",
+              "content/world/entity-placement",
+              "content/world/resources",
+              "content/world/location-cards",
+              "content/world/world-timeline"
+            ]
+          },
+          {
+            "group": "Biome details",
+            "expanded": false,
+            "pages": [
+              "content/world/biomes/grassland",
+              "content/world/biomes/woodland",
+              "content/world/biomes/wetland",
+              "content/world/biomes/fertile",
+              "content/world/biomes/rocky",
+              "content/world/biomes/sand",
+              "content/world/biomes/snow",
+              "content/world/biomes/flame",
+              "content/world/biomes/deepwater",
+              "content/world/biomes/ruins"
+            ]
+          },
+          {
+            "group": "Locations",
+            "pages": [
+              "content/world/locations/zhuolu",
+              "content/world/locations/qingqiu",
+              "content/world/locations/wushan-pass",
+              "content/world/locations/yunmeng-marsh",
+              "content/world/locations/xiaotai-camp"
+            ]
+          },
+          {
+            "group": "Characters",
+            "pages": [
+              "content/world/characters/protagonist",
+              "content/world/characters/npc-chuwu",
+              "content/world/characters/npc-daijuzi",
+              "content/world/characters/npc-laosang",
+              "content/world/characters/npc-lichu",
+              "content/world/characters/npc-like",
+              "content/world/characters/npc-mopei",
+              "content/world/characters/npc-qinbianshou",
+              "content/world/characters/npc-shiyu",
+              "content/world/characters/npc-xuanjiu",
+              "content/world/characters/npc-yubo"
+            ]
+          },
+          {
+            "group": "Flora & Fauna",
+            "pages": [
+              "content/world/flora/herbs",
+              "content/world/flora/plants",
+              "content/world/flora/trees",
+              "content/world/flora/special",
+              "content/world/fauna/beasts",
+              "content/world/fauna/birds",
+              "content/world/fauna/aquatic",
+              "content/world/fauna/dragons",
+              "content/world/fauna/humanoid",
+              "content/world/fauna/insects",
+              "content/world/fauna/serpents",
+              "content/world/fauna/spirits"
+            ]
+          },
+          {
+            "group": "Narrative arcs",
+            "pages": [
+              "content/world/narrative-arcs/歧路",
+              "content/world/narrative-arcs/恩与仇",
+              "content/world/narrative-arcs/安和伶"
+            ]
+          },
+          {
+            "group": "World proposals",
+            "expanded": false,
+            "pages": [
+              "content/world/proposals/p-anchor-characters",
+              "content/world/proposals/p-character-roster",
+              "content/world/proposals/p-cultivation-ecology",
+              "content/world/proposals/p-entity-content-plan",
+              "content/world/proposals/p-long-lived-characters",
+              "content/world/proposals/p-narrative-pillars",
+              "content/world/proposals/p-spring-autumn-652bc",
+              "content/world/proposals/p-world-characters",
+              "content/world/proposals/p-world-tensions"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "AI Narrative",
+        "groups": [
+          {
+            "group": "AI narrative systems",
+            "pages": [
+              "content/ai-narrative/overview",
+              "content/ai-narrative/luoshu",
+              "content/ai-narrative/lingxi",
+              "content/ai-narrative/taiyi",
+              "content/ai-narrative/siming",
+              "content/ai-narrative/director",
+              "content/ai-narrative/quest-system",
+              "content/ai-narrative/storylet-templates",
+              "content/ai-narrative/narrative-presentation"
+            ]
+          },
+          {
+            "group": "AI narrative proposals",
+            "expanded": false,
+            "pages": [
+              "content/ai-narrative/proposals/p-choice-consequence-system",
+              "content/ai-narrative/proposals/p-environmental-storytelling",
+              "content/ai-narrative/proposals/p-lingxi-advanced-architecture",
+              "content/ai-narrative/proposals/p-quest-type-taxonomy",
+              "content/ai-narrative/proposals/p-text-carrier-system",
+              "content/ai-narrative/proposals/p-world-state-impact"
+            ]
+          },
+          {
+            "group": "Simulation",
+            "pages": [
+              "content/simulation/ecology",
+              "content/simulation/wuxing-yinyang",
+              "content/simulation/qi-simulation-model",
+              "content/simulation/pcg"
+            ]
+          },
+          {
+            "group": "Simulation proposals",
+            "expanded": false,
+            "pages": [
+              "content/simulation/proposals/p-environmental-qi",
+              "content/simulation/proposals/p-wuxing-environment-simulation",
+              "content/simulation/proposals/p-wuxing-interaction-cycles"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Milestones",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "content/milestones/status-n-goal",
+              "content/milestones/playthrough-audit-template"
+            ]
+          },
+          {
+            "group": "GDC 2026",
+            "pages": [
+              "content/milestones/GDC26/GDC-PLAN",
+              "content/milestones/GDC26/FLOW",
+              "content/milestones/GDC26/AI-EXPERIMENT-PLAN",
+              "content/milestones/GDC26/DATA-ALIGNMENT",
+              "content/milestones/GDC26/item-inventory",
+              "content/milestones/GDC26/asset-requirements",
+              "content/milestones/GDC26/opening-cutscene",
+              "content/milestones/GDC26/location-def-reference",
+              "content/milestones/GDC26/narrative-fusion-reference",
+              "content/milestones/GDC26/map-semantic-restructure",
+              "content/milestones/GDC26/UI-ANALYSIS",
+              "content/milestones/GDC26/ui-audit-baseline",
+              "content/milestones/GDC26/ui-improvement-baseline"
+            ]
+          },
+          {
+            "group": "Playtest",
+            "pages": [
+              "content/milestones/Playtest/JOURNEY"
+            ]
+          },
+          {
+            "group": "Art & Reference",
+            "pages": [
+              "content/art/art-strategy",
+              "content/art/cultivation-visuals",
+              "content/art/scene-descriptions"
             ]
           }
         ]
@@ -71,52 +490,32 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "GitHub",
+          "href": "https://github.com/Glass-Bead-Games-Inc/ShanhaiDesign",
+          "icon": "github"
         }
       ]
     }
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "label": "GitHub",
+        "href": "https://github.com/Glass-Bead-Games-Inc/ShanhaiDesign"
       }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
+    ]
   },
   "contextual": {
     "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
+      "copy",
+      "view",
+      "claude",
+      "cursor"
+    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/Glass-Bead-Games-Inc"
     }
   }
 }

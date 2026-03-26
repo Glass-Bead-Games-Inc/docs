@@ -5,3 +5,11 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# Submodule non-doc files
+content/.git
+content/.gitignore
+content/.gitattributes
+content/tools/
+content/design_template/
+content/CLAUDE.md
